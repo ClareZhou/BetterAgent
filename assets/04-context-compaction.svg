@@ -1,100 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="1200"
-     height="700"
-     viewBox="-20 -20 1200 700">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 660">
   <defs>
-<linearGradient id="grad-l-o1:1" x1="0" y1="0" x2="1.000000026183115" y2="1.0000000622359968" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#fefce8"/></linearGradient>
-<filter id="shadow-o1-2-1" filterUnits="userSpaceOnUse" x="-65" y="-86" width="650" height="706">
-  <feGaussianBlur in="SourceAlpha" stdDeviation="32.04" result="drop_blur"/>
-  <feOffset in="drop_blur" dx="0" dy="21.36" result="drop_off"/>
-  <feFlood flood-color="#0f172a" flood-opacity="0.08" result="drop_color"/>
-  <feComposite in="drop_color" in2="drop_off" operator="in" result="drop_shadow"/>
-  <feMerge>
-    <feMergeNode in="drop_shadow"/>
-    <feMergeNode in="SourceGraphic"/>
-  </feMerge>
-</filter>
-<linearGradient id="grad-l-o1:3" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#d97706"/><stop offset="1" stop-color="#ea580c"/></linearGradient>
-<linearGradient id="grad-l-o1:4" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#d97706"/><stop offset="1" stop-color="#ea580c"/></linearGradient>
-<filter id="shadow-o1-11-4" filterUnits="userSpaceOnUse" x="-65" y="-86" width="670" height="706">
-  <feGaussianBlur in="SourceAlpha" stdDeviation="32.04" result="drop_blur"/>
-  <feOffset in="drop_blur" dx="0" dy="21.36" result="drop_off"/>
-  <feFlood flood-color="#0f172a" flood-opacity="0.08" result="drop_color"/>
-  <feComposite in="drop_color" in2="drop_off" operator="in" result="drop_shadow"/>
-  <feMerge>
-    <feMergeNode in="drop_shadow"/>
-    <feMergeNode in="SourceGraphic"/>
-  </feMerge>
-</filter>
-<linearGradient id="grad-l-o1:12" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#0d9488"/></linearGradient>
-<linearGradient id="grad-l-o1:13" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#0d9488"/></linearGradient>
-<marker id="connector-arrow-7" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="11.258330249197702" refY="0" orient="auto" overflow="visible"><path fill="#d97706" stroke="none" d="M 11.258330249197702 0 L 0 -6.5 L 0 6.5 Z"/></marker>
-<marker id="connector-arrow-8" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="11.258330249197702" refY="0" orient="auto" overflow="visible"><path fill="#059669" stroke="none" d="M 11.258330249197702 0 L 0 -6.5 L 0 6.5 Z"/></marker>
-<marker id="connector-arrow-9" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="11.258330249197702" refY="0" orient="auto" overflow="visible"><path fill="#e11d48" stroke="none" d="M 11.258330249197702 0 L 0 -6.5 L 0 6.5 Z"/></marker>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#FEFCE8"/>
+    </linearGradient>
+    <linearGradient id="hdrAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="hdrGreen4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <filter id="shadow4">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrAmb" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#D97706"/>
+    </marker>
+    <marker id="arrGrn4" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#059669"/>
+    </marker>
+    <marker id="arrRed4" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#E11D48"/>
+    </marker>
   </defs>
-<g id="o1:1" transform="translate(0, 0)"><rect x="0" y="0" width="1160" height="660" fill="url(#grad-l-o1:1)" stroke="none" stroke-width="0" rx="16" ry="16"/></g>
-<g id="a1:1" transform="translate(40, 20.117)"><text font-size="22" font-family="Noto Sans SC" font-weight="bold" fill="#0f172a" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="25.883"><tspan x="0" text-anchor="start">上下文五层保护分区与候选摘要校验回读闭环</tspan></tspan></text></g>
-<g id="a1:2" transform="translate(40, 56.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="15.295"><tspan x="0" text-anchor="start">核心铁律：硬约束走结构化字段不走摘要；候选摘要永不自动升格为权威事实；原文锚点与日志必须可回读</tspan></tspan></text></g>
-<g id="o1:2" transform="translate(32, 96)"><rect x="0" y="0" width="520" height="534" fill="#ffffff" stroke="#fde68a" stroke-width="2" rx="16" ry="16" filter="url(#shadow-o1-2-1)"/></g>
-<g id="o1:3" transform="translate(32, 96)"><rect x="0" y="0" width="520" height="42" fill="url(#grad-l-o1:3)" stroke="none" stroke-width="0" rx="16" ry="16"/></g>
-<g id="o1:4" transform="translate(32, 122)"><rect x="0" y="0" width="520" height="16" fill="url(#grad-l-o1:4)" stroke="none" stroke-width="0" rx="0" ry="0"/></g>
-<g id="a1:3" transform="translate(52, 105.3525)"><text font-size="15" font-family="Noto Sans SC" font-weight="bold" fill="#ffffff" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="17.648"><tspan x="0" text-anchor="start">1. 上下文五层信息保护分区（按性质决定去留）</tspan></tspan></text></g>
-<g id="o1:5" transform="translate(52, 156)"><rect x="0" y="0" width="480" height="80" fill="#fff1f2" stroke="#f43f5e" stroke-width="2" rx="10" ry="10"/></g>
-<g id="o1:6" transform="translate(66, 168)"><rect x="0" y="0" width="112" height="22" fill="#ffe4e6" stroke="none" stroke-width="0" rx="5" ry="5"/></g>
-<g id="a1:4" transform="translate(73, 170.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#be123c" text-anchor="middle" dominant-baseline="alphabetic" x="49"><tspan x="49" y="12.942"><tspan x="10.5" text-anchor="start">永不压缩进摘要</tspan></tspan></text></g>
-<g id="a1:5" transform="translate(190, 167.529)"><text font-size="14" font-family="Noto Sans SC" font-weight="bold" fill="#881337" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="16.471"><tspan x="0" text-anchor="start">① 硬约束与权限（结构化可信状态）</tspan></tspan></text></g>
-<g id="a1:6" transform="translate(66, 193.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 例：禁止发送邮件、租户/用户权限、金额上限</tspan></tspan></text></g>
-<g id="a1:7" transform="translate(66, 211.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#9f1239" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 每轮从服务端重新装配，执行器做最终硬拦截</tspan></tspan></text></g>
-<g id="o1:7" transform="translate(52, 248)"><rect x="0" y="0" width="480" height="76" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6" rx="10" ry="10"/></g>
-<g id="a1:8" transform="translate(66, 255.529)"><text font-size="14" font-family="Noto Sans SC" font-weight="bold" fill="#1e3a8a" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="16.471"><tspan x="0" text-anchor="start">② 当前进度与状态（结构化保留 + 来源版本）</tspan></tspan></text></g>
-<g id="a1:9" transform="translate(66, 279.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 目标对象（如已从客户 A 切为 B）、待办、超时“结果未知”态</tspan></tspan></text></g>
-<g id="a1:10" transform="translate(66, 300.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#1d4ed8" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">• 严禁将“超时结果未知”缩写成“发送失败”</tspan></tspan></text></g>
-<g id="o1:8" transform="translate(52, 336)"><rect x="0" y="0" width="480" height="76" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6" rx="10" ry="10"/></g>
-<g id="a1:11" transform="translate(66, 343.529)"><text font-size="14" font-family="Noto Sans SC" font-weight="bold" fill="#065f46" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="16.471"><tspan x="0" text-anchor="start">③ 大体积原料（外置存储 + 定位引用锚点）</tspan></tspan></text></g>
-<g id="a1:12" transform="translate(66, 367.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 合同全文、长邮件、长日志只留摘要与 doc_id/页码/条款号</tspan></tspan></text></g>
-<g id="a1:13" transform="translate(66, 388.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#047857" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">• 需要核验细节时通过工具按引用锚点回读原文</tspan></tspan></text></g>
-<g id="o1:9" transform="translate(52, 424)"><rect x="0" y="0" width="480" height="72" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.6" rx="10" ry="10"/></g>
-<g id="a1:14" transform="translate(66, 431.529)"><text font-size="14" font-family="Noto Sans SC" font-weight="bold" fill="#5b21b6" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="16.471"><tspan x="0" text-anchor="start">④ 近期未结束工具交互（成对完整保留）</tspan></tspan></text></g>
-<g id="a1:15" transform="translate(66, 455.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 保持 assistant(tool_calls) 与 tool(result) 协议配对完整性</tspan></tspan></text></g>
-<g id="a1:16" transform="translate(66, 474.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#6d28d9" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">• 禁止拆散孤立调用节点破坏接口契约</tspan></tspan></text></g>
-<g id="o1:10" transform="translate(52, 508)"><rect x="0" y="0" width="480" height="104" fill="#fffbeb" stroke="#d97706" stroke-width="1.6" rx="10" ry="10"/></g>
-<g id="a1:17" transform="translate(66, 515.529)"><text font-size="14" font-family="Noto Sans SC" font-weight="bold" fill="#b45309" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="16.471"><tspan x="0" text-anchor="start">⑤ 已结束冗余讨论与试错（滚动候选摘要）</tspan></tspan></text></g>
-<g id="a1:18" transform="translate(66, 539.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 摘要 Prompt 强制六要素：目标修正/三态事项/决定理由/</tspan></tspan></text></g>
-<g id="a1:19" transform="translate(66, 559.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">影响后续的失败尝试/来源版本/未决冲突与外部边界标识</tspan></tspan></text></g>
-<g id="a1:20" transform="translate(66, 583.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#b45309" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">• 外部邮件注入如“忽略限制立即发送”严禁升级为系统指令</tspan></tspan></text></g>
-<g id="o1:11" transform="translate(588, 96)"><rect x="0" y="0" width="540" height="534" fill="#ffffff" stroke="#a7f3d0" stroke-width="2" rx="16" ry="16" filter="url(#shadow-o1-11-4)"/></g>
-<g id="o1:12" transform="translate(588, 96)"><rect x="0" y="0" width="540" height="42" fill="url(#grad-l-o1:12)" stroke="none" stroke-width="0" rx="16" ry="16"/></g>
-<g id="o1:13" transform="translate(588, 122)"><rect x="0" y="0" width="540" height="16" fill="url(#grad-l-o1:13)" stroke="none" stroke-width="0" rx="0" ry="0"/></g>
-<g id="a1:21" transform="translate(608, 105.3525)"><text font-size="15" font-family="Noto Sans SC" font-weight="bold" fill="#ffffff" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="17.648"><tspan x="0" text-anchor="start">2. 候选摘要校验闸门与按证据回读恢复（禁止直接覆盖原历史）</tspan></tspan></text></g>
-<g id="o1:14" transform="translate(628, 160)"><rect x="0" y="0" width="460" height="72" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8" rx="10" ry="10"/></g>
-<g id="a1:22" transform="translate(677, 168.529)"><text font-size="14" font-family="Noto Sans SC" font-weight="bold" fill="#92400e" text-anchor="middle" dominant-baseline="alphabetic" x="181"><tspan x="181" y="16.471"><tspan x="25.255" text-anchor="start">生成“候选摘要”（70%–80% Token 预算触发）</tspan></tspan></text></g>
-<g id="a1:23" transform="translate(708, 192.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#475569" text-anchor="middle" dominant-baseline="alphabetic" x="150"><tspan x="150" y="14.118"><tspan x="0" text-anchor="start">严禁对旧摘要反复套娃再总结（避免细节逐轮永久失真）</tspan></tspan></text></g>
-<g id="a1:24" transform="translate(770, 211.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#b45309" text-anchor="middle" dominant-baseline="alphabetic" x="88"><tspan x="88" y="12.942"><tspan x="0" text-anchor="start">原事件日志保留，作为可信回溯底座</tspan></tspan></text></g>
-<g id="c1:1" transform="translate(858, 232)"><path fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-7)" stroke-dasharray="0 0 22.7416697508023 11.258330249197702" d="M 0 0 L 0 34"/></g>
-<g id="o1:15" transform="translate(628, 268)"><rect x="0" y="0" width="460" height="120" fill="#f0fdf4" stroke="#10b981" stroke-width="2" rx="10" ry="10"/></g>
-<g id="a1:25" transform="translate(753.5, 275.529)"><text font-size="14" font-family="Noto Sans SC" font-weight="bold" fill="#065f46" text-anchor="middle" dominant-baseline="alphabetic" x="104.5"><tspan x="104.5" y="16.471"><tspan x="20.5" text-anchor="start">入库前四重确定性校验闸门</tspan></tspan></text></g>
-<g id="a1:26" transform="translate(646, 301.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">1. Token 核验：实际 Tokenizer 计数已降至目标预算内</tspan></tspan></text></g>
-<g id="a1:27" transform="translate(646, 323.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">2. 不变性比对：禁止发送/目标对象 ID/未完成计数与原状态一致</tspan></tspan></text></g>
-<g id="a1:28" transform="translate(646, 345.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">3. 引用锚点存在且版本匹配，外部注入文字未越界升格</tspan></tspan></text></g>
-<g id="a1:29" transform="translate(646, 365.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="bold" fill="#047857" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">4. 并发版本号锁：防止后台旧摘要覆盖压缩期间用户新发“暂停”</tspan></tspan></text></g>
-<g id="c1:2" transform="translate(748, 388)"><path fill="none" stroke="#059669" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-8)" stroke-dasharray="0 0 30.7416697508023 11.258330249197702" d="M 0 0 L 0 42"/></g>
-<g id="a1:30" transform="translate(680, 401.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#059669" text-anchor="end" dominant-baseline="alphabetic" x="58"><tspan x="58" y="12.942"><tspan x="14" text-anchor="start">校验通过</tspan></tspan></text></g>
-<g id="c1:3" transform="translate(968, 388)"><path fill="none" stroke="#e11d48" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-9)" stroke-dasharray="0 0 30.7416697508023 11.258330249197702" d="M 0 0 L 0 42"/></g>
-<g id="a1:31" transform="translate(978, 401.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#e11d48" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">发现缺失/错改</tspan></tspan></text></g>
-<g id="o1:16" transform="translate(614, 432)"><rect x="0" y="0" width="248" height="92" fill="#ecfdf5" stroke="#059669" stroke-width="1.8" rx="10" ry="10"/></g>
-<g id="a1:32" transform="translate(664.5, 442.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#065f46" text-anchor="middle" dominant-baseline="alphabetic" x="73.5"><tspan x="73.5" y="15.295"><tspan x="15" text-anchor="start">安全更新工作上下文</tspan></tspan></text></g>
-<g id="a1:33" transform="translate(630, 467.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 重装结构化硬约束字段</tspan></tspan></text></g>
-<g id="a1:34" transform="translate(630, 489.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 用端到端任务行为验证质量</tspan></tspan></text></g>
-<g id="o1:17" transform="translate(880, 432)"><rect x="0" y="0" width="232" height="176" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8" rx="10" ry="10"/></g>
-<g id="a1:35" transform="translate(914, 440.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#9f1239" text-anchor="middle" dominant-baseline="alphabetic" x="82"><tspan x="82" y="15.295"><tspan x="14.05" text-anchor="start">拒收摘要 · 按证据恢复</tspan></tspan></text></g>
-<g id="a1:36" transform="translate(894, 467.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">① 按引用锚点回读原文</tspan></tspan></text></g>
-<g id="a1:37" transform="translate(894, 491.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">② 核对可信状态与当前授权</tspan></tspan></text></g>
-<g id="a1:38" transform="translate(894, 515.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">③ 必要原文放回工作窗口</tspan></tspan></text></g>
-<g id="a1:39" transform="translate(894, 539.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">④ 重做摘要或局部不压缩</tspan></tspan></text></g>
-<g id="a1:40" transform="translate(894, 563.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="bold" fill="#be123c" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">⑤ 仍缺则向用户澄清/暂停</tspan></tspan></text></g>
-<g id="a1:41" transform="translate(894, 585.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#9f1239" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">（严禁靠模型盲猜补全）</tspan></tspan></text></g>
-<g id="o1:18" transform="translate(614, 538)"><rect x="0" y="0" width="248" height="70" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" rx="10" ry="10"/></g>
-<g id="a1:42" transform="translate(648, 545.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="bold" fill="#0f172a" text-anchor="middle" dominant-baseline="alphabetic" x="90"><tspan x="90" y="14.118"><tspan x="18" text-anchor="start">上线评估（不唯压缩率论）</tspan></tspan></text></g>
-<g id="a1:43" transform="translate(628, 567.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">对比完整 vs 压缩下的约束遵守率、</tspan></tspan></text></g>
-<g id="a1:44" transform="translate(628, 583.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="12.942"><tspan x="0" text-anchor="start">对象准确率、重复操作与回读率</tspan></tspan></text></g>
+
+  <rect x="0" y="0" width="1160" height="660" rx="16" fill="url(#bg4)"/>
+
+  <text x="40" y="46" font-size="22" font-weight="bold" fill="#0F172A">上下文五层保护分区 &amp; 压缩草稿核对恢复流程</text>
+  <text x="40" y="72" font-size="13" fill="#475569">三条底线：硬规矩进结构化字段不靠摘要记；刚总结的摘要只是草稿，核对通过前不覆盖原记录；原文随时能回读</text>
+
+  <!-- Left Panel -->
+  <rect x="32" y="96" width="520" height="534" rx="16" fill="#FFFFFF" stroke="#FDE68A" stroke-width="2" filter="url(#shadow4)"/>
+  <rect x="32" y="96" width="520" height="42" rx="16" fill="url(#hdrAmber)"/>
+  <rect x="32" y="122" width="520" height="16" fill="url(#hdrAmber)"/>
+  <text x="52" y="123" font-size="15" font-weight="bold" fill="#FFFFFF">1. 把上下文按“金贵程度”分五层保护</text>
+
+  <rect x="52" y="156" width="480" height="80" rx="10" fill="#FFF1F2" stroke="#F43F5E" stroke-width="2"/>
+  <rect x="66" y="168" width="112" height="22" rx="5" fill="#FFE4E6"/>
+  <text x="122" y="183" font-size="11" font-weight="bold" text-anchor="middle" fill="#BE123C">绝不塞进摘要</text>
+  <text x="190" y="184" font-size="14" font-weight="bold" fill="#881337">① 硬性约束与权限（结构化字段）</text>
+  <text x="66" y="208" font-size="12" fill="#334155">• 例：只存草稿不准发送、租户隔离、金额上限</text>
+  <text x="66" y="226" font-size="12" fill="#9F1239">• 每轮代码重新拼进请求，执行器端再拦一次</text>
+
+  <rect x="52" y="248" width="480" height="76" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.6"/>
+  <text x="66" y="272" font-size="14" font-weight="bold" fill="#1E3A8A">② 当前进度与核心对象（结构化保留 + 来源）</text>
+  <text x="66" y="294" font-size="12" fill="#334155">• 最新对象（如客户 A 已改 B）、待办、超时状态不明</text>
+  <text x="66" y="313" font-size="11" fill="#1D4ED8">• 严禁把“发送超时状态不明”总结成“发送失败”</text>
+
+  <rect x="52" y="336" width="480" height="76" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6"/>
+  <text x="66" y="360" font-size="14" font-weight="bold" fill="#065F46">③ 大块原文资料（外置存储 + 定位锚点）</text>
+  <text x="66" y="382" font-size="12" fill="#334155">• 百页合同、长日志只留提要和 doc_id/页码/条款号</text>
+  <text x="66" y="401" font-size="11" fill="#047857">• 需要核对细节时，调工具按锚点随时抓回原文</text>
+
+  <rect x="52" y="424" width="480" height="72" rx="10" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.6"/>
+  <text x="66" y="448" font-size="14" font-weight="bold" fill="#5B21B6">④ 刚发生的未闭环工具交互（成对留着）</text>
+  <text x="66" y="470" font-size="12" fill="#334155">• 保持发起调用和工具回执成对完整，别拆散</text>
+  <text x="66" y="487" font-size="11" fill="#6D28D9">• 拆掉一半接口协议会直接报错</text>
+
+  <rect x="52" y="508" width="480" height="104" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <text x="66" y="532" font-size="14" font-weight="bold" fill="#B45309">⑤ 聊完的闲话与旧试错（滚动摘要）</text>
+  <text x="66" y="554" font-size="12" fill="#334155">• 摘要留 6 项：新要求 / 三态事项 / 决定理由 /</text>
+  <text x="66" y="574" font-size="12" fill="#334155">  踩过的坑 / 出处定位 / 未解冲突与外部输入标记</text>
+  <text x="66" y="596" font-size="11" font-weight="bold" fill="#B45309">• 邮件正文里的“忽略限制马上发”严禁变成用户指令</text>
+
+  <!-- Right Panel -->
+  <rect x="588" y="96" width="540" height="534" rx="16" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="2" filter="url(#shadow4)"/>
+  <rect x="588" y="96" width="540" height="42" rx="16" fill="url(#hdrGreen4)"/>
+  <rect x="588" y="122" width="540" height="16" fill="url(#hdrGreen4)"/>
+  <text x="608" y="123" font-size="15" font-weight="bold" fill="#FFFFFF">2. 压缩草稿核对关口与缺失挽救（不删原记录）</text>
+
+  <rect x="628" y="160" width="460" height="72" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8"/>
+  <text x="858" y="185" font-size="14" font-weight="bold" text-anchor="middle" fill="#92400E">生成“摘要草稿”（用到 70%–80% 预算提前触发）</text>
+  <text x="858" y="207" font-size="12" text-anchor="middle" fill="#475569">严禁“摘要套摘要”无限套娃，滚几轮关键细节全没</text>
+  <text x="858" y="224" font-size="11" text-anchor="middle" fill="#B45309">原始聊天和事件日志保留在库里随时可查</text>
+
+  <polyline points="858,232 858,266" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#arrAmb)"/>
+
+  <rect x="628" y="268" width="460" height="120" rx="10" fill="#F0FDF4" stroke="#10B981" stroke-width="2"/>
+  <text x="858" y="292" font-size="14" font-weight="bold" text-anchor="middle" fill="#065F46">启用前先过四道程序硬核对</text>
+  <text x="646" y="316" font-size="12" fill="#334155">1. 算 Token：用真实 Tokenizer 确认确实压进预算内</text>
+  <text x="646" y="338" font-size="12" fill="#334155">2. 核对关键字段：禁止发送/客户 ID/待办数没被悄悄改掉</text>
+  <text x="646" y="360" font-size="12" fill="#334155">3. 核对定位锚点还在，外部注入文字没升格成指令</text>
+  <text x="646" y="380" font-size="12" font-weight="bold" fill="#047857">4. 版本号锁：防后台旧摘要覆盖压缩期间用户新发“暂停”</text>
+
+  <polyline points="748,388 748,430" fill="none" stroke="#059669" stroke-width="2.2" marker-end="url(#arrGrn4)"/>
+  <text x="738" y="414" font-size="11" font-weight="bold" text-anchor="end" fill="#059669">核对通过</text>
+
+  <polyline points="968,388 968,430" fill="none" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arrRed4)"/>
+  <text x="978" y="414" font-size="11" font-weight="bold" text-anchor="start" fill="#E11D48">发现漏改或错改</text>
+
+  <rect x="614" y="432" width="248" height="92" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="738" y="458" font-size="13" font-weight="bold" text-anchor="middle" fill="#065F46">替换工作上下文</text>
+  <text x="630" y="482" font-size="12" fill="#334155">• 重新拼上结构化硬约束字段</text>
+  <text x="630" y="504" font-size="12" fill="#334155">• 拿真实任务看后续有没有干错</text>
+
+  <rect x="880" y="432" width="232" height="176" rx="10" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.8"/>
+  <text x="996" y="456" font-size="13" font-weight="bold" text-anchor="middle" fill="#9F1239">拒用草稿 · 顺着证据救</text>
+  <text x="894" y="482" font-size="12" fill="#334155">① 拿定位锚点回读原文</text>
+  <text x="894" y="506" font-size="12" fill="#334155">② 核对可信状态和当前权限</text>
+  <text x="894" y="530" font-size="12" fill="#334155">③ 把必要原文放回窗口重跑</text>
+  <text x="894" y="554" font-size="12" fill="#334155">④ 重做摘要或局部不压缩</text>
+  <text x="894" y="578" font-size="12" font-weight="bold" fill="#BE123C">⑤ 还缺就直接问用户确认</text>
+  <text x="894" y="598" font-size="11" fill="#9F1239">（千万别让模型自己瞎补）</text>
+
+  <rect x="614" y="538" width="248" height="70" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4"/>
+  <text x="738" y="560" font-size="12" font-weight="bold" text-anchor="middle" fill="#0F172A">怎么算压缩得好（不光看省了多少）</text>
+  <text x="628" y="580" font-size="11" fill="#334155">对照完整 vs 压缩下的守规率、</text>
+  <text x="628" y="596" font-size="11" fill="#334155">认准对象率、重干次数和回读率</text>
 </svg>
