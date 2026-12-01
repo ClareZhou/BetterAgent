@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="700"
+     viewBox="-20 -20 1200 700">
+  <defs>
+<linearGradient id="grad-l-o1:1" x1="0" y1="0" x2="1.000000026183115" y2="1.0000000622359968" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#f0f9ff"/></linearGradient>
+<filter id="shadow-o1-2-1" filterUnits="userSpaceOnUse" x="-29" y="-38" width="1154" height="310">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="14.04" result="drop_blur"/>
+  <feOffset in="drop_blur" dx="0" dy="9.36" result="drop_off"/>
+  <feFlood flood-color="#0f172a" flood-opacity="0.08" result="drop_color"/>
+  <feComposite in="drop_color" in2="drop_off" operator="in" result="drop_shadow"/>
+  <feMerge>
+    <feMergeNode in="drop_shadow"/>
+    <feMergeNode in="SourceGraphic"/>
+  </feMerge>
+</filter>
+<linearGradient id="grad-l-o1:3" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#0284c7"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+<linearGradient id="grad-l-o1:4" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#0284c7"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+<marker id="connector-arrow-4" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="11.258330249197702" refY="0" orient="auto" overflow="visible"><path fill="#0284c7" stroke="none" d="M 11.258330249197702 0 L 0 -6.5 L 0 6.5 Z"/></marker>
+<marker id="connector-arrow-5" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="11.258330249197702" refY="0" orient="auto" overflow="visible"><path fill="#7c3aed" stroke="none" d="M 11.258330249197702 0 L 0 -6.5 L 0 6.5 Z"/></marker>
+<filter id="shadow-o1-11-6" filterUnits="userSpaceOnUse" x="-35" y="-46" width="1166" height="376">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="17.04" result="drop_blur"/>
+  <feOffset in="drop_blur" dx="0" dy="11.36" result="drop_off"/>
+  <feFlood flood-color="#0f172a" flood-opacity="0.08" result="drop_color"/>
+  <feComposite in="drop_color" in2="drop_off" operator="in" result="drop_shadow"/>
+  <feMerge>
+    <feMergeNode in="drop_shadow"/>
+    <feMergeNode in="SourceGraphic"/>
+  </feMerge>
+</filter>
+<linearGradient id="grad-l-o1:12" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+<linearGradient id="grad-l-o1:13" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+<marker id="connector-arrow-9" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="11.258330249197702" refY="0" orient="auto" overflow="visible"><path fill="#7c3aed" stroke="none" d="M 11.258330249197702 0 L 0 -6.5 L 0 6.5 Z"/></marker>
+<marker id="connector-arrow-10" markerUnits="userSpaceOnUse" markerWidth="40" markerHeight="40" refX="11.258330249197702" refY="0" orient="auto" overflow="visible"><path fill="#dc2626" stroke="none" d="M 11.258330249197702 0 L 0 -6.5 L 0 6.5 Z"/></marker>
+  </defs>
+<g id="o1:1" transform="translate(0, 0)"><rect x="0" y="0" width="1160" height="660" fill="url(#grad-l-o1:1)" stroke="none" stroke-width="0" rx="16" ry="16"/></g>
+<g id="a1:1" transform="translate(40, 20.117)"><text font-size="22" font-family="Noto Sans SC" font-weight="bold" fill="#0f172a" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="25.883"><tspan x="0" text-anchor="start">单 Agent 工具并行 vs 多 Agent 协作选型与分布式一致性架构</tspan></tspan></text></g>
+<g id="a1:2" transform="translate(40, 56.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="15.295"><tspan x="0" text-anchor="start">黄金原则：工具并行 ≠ 多 Agent；优先单 Agent 基线，仅对独立探索子任务拆分并用“预算对齐对照实验”证伪或证实</tspan></tspan></text></g>
+<g id="o1:2" transform="translate(32, 94)"><rect x="0" y="0" width="1096" height="234" fill="#ffffff" stroke="#bae6fd" stroke-width="2" rx="16" ry="16" filter="url(#shadow-o1-2-1)"/></g>
+<g id="o1:3" transform="translate(32, 94)"><rect x="0" y="0" width="1096" height="40" fill="url(#grad-l-o1:3)" stroke="none" stroke-width="0" rx="16" ry="16"/></g>
+<g id="o1:4" transform="translate(32, 118)"><rect x="0" y="0" width="1096" height="16" fill="url(#grad-l-o1:4)" stroke="none" stroke-width="0" rx="0" ry="0"/></g>
+<g id="a1:3" transform="translate(52, 102.3525)"><text font-size="15" font-family="Noto Sans SC" font-weight="bold" fill="#ffffff" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="17.648"><tspan x="0" text-anchor="start">上半场：三档架构选型漏斗（从最简开始，拒绝“先设角色再找任务”）</tspan></tspan></text></g>
+<g id="o1:5" transform="translate(54, 152)"><rect x="0" y="0" width="276" height="154" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6" rx="12" ry="12"/></g>
+<g id="o1:6" transform="translate(70, 164)"><rect x="0" y="0" width="96" height="24" fill="#e2e8f0" stroke="none" stroke-width="0" rx="6" ry="6"/></g>
+<g id="a1:4" transform="translate(89, 167.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#334155" text-anchor="middle" dominant-baseline="alphabetic" x="29"><tspan x="29" y="12.942"><tspan x="7" text-anchor="start">首选基线</tspan></tspan></text></g>
+<g id="a1:5" transform="translate(70, 192.3525)"><text font-size="15" font-family="Noto Sans SC" font-weight="bold" fill="#0f172a" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="17.648"><tspan x="0" text-anchor="start">1. 固定工作流（DAG）</tspan></tspan></text></g>
+<g id="a1:6" transform="translate(70, 219.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 步骤确定、规则稳定（如查 3 接口算报表）</tspan></tspan></text></g>
+<g id="a1:7" transform="translate(70, 241.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#475569" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 接口独立直接并发，无需动态 Loop</tspan></tspan></text></g>
+<g id="a1:8" transform="translate(70, 269.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="bold" fill="#0369a1" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">代表开销：零调度协调代价</tspan></tspan></text></g>
+<g id="c1:1" transform="translate(330, 229)"><path fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-4)" stroke-dasharray="0 0 26.7416697508023 11.258330249197702" d="M 0 0 L 38 0"/></g>
+<g id="o1:7" transform="translate(370, 152)"><rect x="0" y="0" width="330" height="154" fill="#eff6ff" stroke="#2563eb" stroke-width="2" rx="12" ry="12"/></g>
+<g id="o1:8" transform="translate(386, 164)"><rect x="0" y="0" width="126" height="24" fill="#dbeafe" stroke="none" stroke-width="0" rx="6" ry="6"/></g>
+<g id="a1:9" transform="translate(406.5, 167.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#1d4ed8" text-anchor="middle" dominant-baseline="alphabetic" x="42.5"><tspan x="42.5" y="12.942"><tspan x="9.5" text-anchor="start">默认生产形态</tspan></tspan></text></g>
+<g id="a1:10" transform="translate(386, 192.3525)"><text font-size="15" font-family="Noto Sans SC" font-weight="bold" fill="#1e3a8a" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="17.648"><tspan x="0" text-anchor="start">2. 单 Agent + 工具并行</tspan></tspan></text></g>
+<g id="a1:11" transform="translate(386, 219.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 紧耦合修改同一模块、强共享状态</tspan></tspan></text></g>
+<g id="a1:12" transform="translate(386, 241.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 可一次派发 3 个独立只读工具（理想 22s）</tspan></tspan></text></g>
+<g id="a1:13" transform="translate(386, 269.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="bold" fill="#1d4ed8" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">瓶颈警示：100+ 工具须走三层动态路由</tspan></tspan></text></g>
+<g id="c1:2" transform="translate(700, 229)"><path fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-5)" stroke-dasharray="0 0 26.7416697508023 11.258330249197702" d="M 0 0 L 38 0"/></g>
+<g id="o1:9" transform="translate(740, 152)"><rect x="0" y="0" width="366" height="154" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2" rx="12" ry="12"/></g>
+<g id="o1:10" transform="translate(756, 164)"><rect x="0" y="0" width="150" height="24" fill="#ede9fe" stroke="none" stroke-width="0" rx="6" ry="6"/></g>
+<g id="a1:14" transform="translate(753, 167.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#6d28d9" text-anchor="middle" dominant-baseline="alphabetic" x="78"><tspan x="78" y="12.942"><tspan x="17.255" text-anchor="start">独立探索 + 预算实验胜出</tspan></tspan></text></g>
+<g id="a1:15" transform="translate(756, 192.3525)"><text font-size="15" font-family="Noto Sans SC" font-weight="bold" fill="#4c1d95" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="17.648"><tspan x="0" text-anchor="start">3. 多 Agent 协作</tspan></tspan></text></g>
+<g id="a1:16" transform="translate(756, 219.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 多方向独立探索/检索，须隔离上下文防污染</tspan></tspan></text></g>
+<g id="a1:17" transform="translate(756, 241.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 耗时 = max(分支) + 规划/交接/汇总/重试</tspan></tspan></text></g>
+<g id="a1:18" transform="translate(756, 269.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="bold" fill="#6d28d9" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">硬准入：对齐 Token 预算后超越“单 Agent 并行”</tspan></tspan></text></g>
+<g id="o1:11" transform="translate(32, 346)"><rect x="0" y="0" width="1096" height="284" fill="#ffffff" stroke="#ddd6fe" stroke-width="2" rx="16" ry="16" filter="url(#shadow-o1-11-6)"/></g>
+<g id="o1:12" transform="translate(32, 346)"><rect x="0" y="0" width="1096" height="40" fill="url(#grad-l-o1:12)" stroke="none" stroke-width="0" rx="16" ry="16"/></g>
+<g id="o1:13" transform="translate(32, 370)"><rect x="0" y="0" width="1096" height="16" fill="url(#grad-l-o1:13)" stroke="none" stroke-width="0" rx="0" ry="0"/></g>
+<g id="a1:19" transform="translate(52, 354.3525)"><text font-size="15" font-family="Noto Sans SC" font-weight="bold" fill="#ffffff" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="17.648"><tspan x="0" text-anchor="start">下半场：多 Agent 分布式一致性与交接控制（Coordinator 掌握主状态唯一写权）</tspan></tspan></text></g>
+<g id="o1:14" transform="translate(54, 408)"><rect x="0" y="0" width="310" height="200" fill="#faf5ff" stroke="#7c3aed" stroke-width="2" rx="12" ry="12"/></g>
+<g id="a1:20" transform="translate(119.5, 416.3525)"><text font-size="15" font-family="Noto Sans SC" font-weight="bold" fill="#4c1d95" text-anchor="middle" dominant-baseline="alphabetic" x="89.5"><tspan x="89.5" y="17.648"><tspan x="13.115" text-anchor="start">主协调者 Coordinator</tspan></tspan></text></g>
+<g id="a1:21" transform="translate(72, 447.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 唯一持有主状态写权（Sub-Agent 仅交候选）</tspan></tspan></text></g>
+<g id="a1:22" transform="translate(72, 471.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 五要素契约：范围/输入版本/权限/证据/预算</tspan></tspan></text></g>
+<g id="a1:23" transform="translate(72, 495.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 确定性重算指标（分子/分母核验防假结论）</tspan></tspan></text></g>
+<g id="a1:24" transform="translate(72, 519.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 区分可选分支 vs 必需分支（失败即降级）</tspan></tspan></text></g>
+<g id="o1:15" transform="translate(72, 554)"><rect x="0" y="0" width="274" height="40" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1" rx="8" ry="8"/></g>
+<g id="a1:25" transform="translate(104.5, 563.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="bold" fill="#5b21b6" text-anchor="middle" dominant-baseline="alphabetic" x="104.5"><tspan x="104.5" y="14.118"><tspan x="16.835" text-anchor="start">计划版本锁：plan_version = v3</tspan></tspan></text></g>
+<g id="o1:16" transform="translate(430, 408)"><rect x="0" y="0" width="270" height="90" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8" rx="10" ry="10"/></g>
+<g id="a1:26" transform="translate(448, 416.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#065f46" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="15.295"><tspan x="0" text-anchor="start">Sub-Agent A（plan_version = v3）</tspan></tspan></text></g>
+<g id="a1:27" transform="translate(448, 439.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 独立沙箱 + 最小权限（隔离 ≠ 权限）</tspan></tspan></text></g>
+<g id="a1:28" transform="translate(448, 461.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#047857" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 返回结构化结论 + 证据锚点（防溢出）</tspan></tspan></text></g>
+<g id="o1:17" transform="translate(430, 518)"><rect x="0" y="0" width="270" height="90" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6 4" rx="10" ry="10"/></g>
+<g id="a1:29" transform="translate(448, 526.7055)"><text font-size="13" font-family="Noto Sans SC" font-weight="bold" fill="#991b1b" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="15.295"><tspan x="0" text-anchor="start">Sub-Agent B（旧版 v2 迟到返回）</tspan></tspan></text></g>
+<g id="a1:30" transform="translate(448, 549.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#7f1d1d" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 主任务已重规划至 v3</tspan></tspan></text></g>
+<g id="a1:31" transform="translate(448, 571.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="bold" fill="#dc2626" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">• 拦截丢弃过期结果，仅记审计日志</tspan></tspan></text></g>
+<g id="c1:3" transform="translate(364, 452)"><path fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#connector-arrow-9)" stroke-dasharray="0 0 52.7416697508023 11.258330249197702" d="M 0 0 L 64 0"/></g>
+<g id="c1:4" transform="translate(366, 564)"><path fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#connector-arrow-10)" d="M 64 0 L 0 0"/></g>
+<g id="a1:32" transform="translate(381.5, 541.0585)"><text font-size="11" font-family="Noto Sans SC" font-weight="bold" fill="#dc2626" text-anchor="middle" dominant-baseline="alphabetic" x="15.5"><tspan x="15.5" y="12.942"><tspan x="4.5" text-anchor="start">拒收</tspan></tspan></text></g>
+<g id="o1:18" transform="translate(748, 408)"><rect x="0" y="0" width="358" height="200" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6" rx="12" ry="12"/></g>
+<g id="a1:33" transform="translate(768, 417.529)"><text font-size="14" font-family="Noto Sans SC" font-weight="bold" fill="#166534" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="16.471"><tspan x="0" text-anchor="start">长时任务与跨部署续跑三件套</tspan></tspan></text></g>
+<g id="a1:34" transform="translate(768, 447.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">1. 状态与进程解耦：只追加事件日志 + 收件箱</tspan></tspan></text></g>
+<g id="a1:35" transform="translate(768, 471.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">+ 无状态 Worker（支持跨部署无缝接管）</tspan></tspan></text></g>
+<g id="a1:36" transform="translate(768, 499.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">2. 写时复制（CoW）环境快照 + 原子并发预留</tspan></tspan></text></g>
+<g id="a1:37" transform="translate(768, 527.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="normal" fill="#334155" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">3. 三态推进：已领取（租约）→ 已解决 → 已合入</tspan></tspan></text></g>
+<g id="a1:38" transform="translate(768, 555.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="bold" fill="#15803d" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">4. 防脏读放大：多代理同源结论沿引用链回查，</tspan></tspan></text></g>
+<g id="a1:39" transform="translate(768, 575.882)"><text font-size="12" font-family="Noto Sans SC" font-weight="bold" fill="#15803d" text-anchor="start" dominant-baseline="alphabetic" x="0"><tspan x="0" y="14.118"><tspan x="0" text-anchor="start">外部写入超时带稳定 ID 先查后重试</tspan></tspan></text></g>
+</svg>
